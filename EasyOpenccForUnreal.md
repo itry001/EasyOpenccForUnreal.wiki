@@ -20,9 +20,19 @@ Anyone who needs to convert Chinese strings between in simplified chinese and tr
 
        return: the converted text
 
-2： BlueprintFunction “ConvertToSimplified("Traditional Text")” Equals “OpenccEasyConvert(Traditional Text, ConversionType::T2S)”
+2： BlueprintFunction “ConvertToSimplified("TraditionalText")” Equals “OpenccEasyConvert(TraditionalText, ConversionType::T2S)”
+
+       pram TraditionalText: the text to convert
+
+       return: the converted text(Simplified)
+
 
 3： BlueprintFunction “ConvertToTraditional("SimplifiedText")” Equals “OpenccEasyConvert(SimplifiedText, ConversionType::S2T)”
+
+       pram SimplifiedText: the text to convert
+
+       return: the converted text(Traditional)
+
 
 
 
