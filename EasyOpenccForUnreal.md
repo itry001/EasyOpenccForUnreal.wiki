@@ -16,7 +16,7 @@ Anyone who needs to convert Chinese strings between in simplified chinese and tr
 
    pram Text: the text to convert
 
-   pram Type: the conversion type, see ConversionType enum for available options
+   pram Type: the conversion type, see ConversionType enum for available options or the next picture
 
    return: the converted text
 
