@@ -19,18 +19,31 @@ return: the converted text
 # The "ConversionType" Tips 
 
 HK2S:Traditional Chinese (Hong Kong Standard) to Simplified Chinese")
+
 HK2T:Traditional Chinese (Hong Kong variant) to Traditional Chinese")
+
 JP2T:New Japanese Kanji (Shinjitai) to Traditional Chinese Characters (Kyūjitai)")
+
 S2HK:Simplified Chinese to Traditional Chinese (Hong Kong Standard)")
+
 S2T:Simplified Chinese to Traditional Chinese ")
+
 S2TW:Simplified Chinese to Traditional Chinese (Taiwan Standard) ")
+
 S2TWP:Simplified Chinese to Traditional Chinese (Taiwan Standard) with Taiwanese idiom ")
+
 T2HK:Traditional Chinese to Traditional Chinese (Hong Kong Standard) ")
+
 T2S:Traditional Chinese to Simplified Chinese ")
+
 T2TW:Traditional Chinese to Traditional Chinese (Taiwan Standard) ")
+
 T2JP:Traditional Chinese Characters (Kyūjitai) to New Japanese Kanji (Shinjitai) ")
+
 TW2S:Traditional Chinese (Taiwan Standard) to Simplified Chinese ")
+
 TW2T:Traditional Chinese (Taiwan standard) to Traditional Chinese ")
+
 TW2SP:Traditional Chinese (Taiwan Standard) to Simplified Chinese with Mainland Chinese idiom ")
 
 
