@@ -11,10 +11,11 @@ Anyone who needs to convert Chinese strings between in simplified chinese and tr
 # How to use
 Call BlueprintFunction "OpenccEasyConvert" to convert a String
 
-UENUM(BlueprintType)
 
+UENUM(BlueprintType)
 enum class ConversionType :uint8
 {
+
 	HK2S = 0  UMETA(DisplayName = "HK2S:Traditional Chinese (Hong Kong Standard) to Simplified Chinese"),
 
 	HK2T	  UMETA(DisplayName = "HK2T:Traditional Chinese (Hong Kong variant) to Traditional Chinese"),
@@ -51,7 +52,9 @@ enum class ConversionType :uint8
 * @pram Type: the conversion type, see ConversionType enum for available options
 * @return: the converted text
 */
+
 static FString OpenccEasyConvert(const FString& Text, ConversionType Type);
+
 
 <img width="1773" height="507" alt="image" src="https://github.com/user-attachments/assets/c70533a5-0c29-42a6-a27b-b59bbf6831be" />
 
