@@ -12,13 +12,18 @@ Anyone who needs to convert Chinese strings between in simplified chinese and tr
 
 # How to use
 
-Call BlueprintFunction "OpenccEasyConvert" to convert a String
+1：Call BlueprintFunction "OpenccEasyConvert" to convert a String
 
 pram Text: the text to convert
 
 pram Type: the conversion type, see ConversionType enum for available options
 
 return: the converted text
+
+2： BlueprintFunction “ConvertToSimplified("Traditional Text")” Equals “OpenccEasyConvert(Traditional Text, ConversionType::T2S)”
+
+3： BlueprintFunction “ConvertToTraditional("SimplifiedText")” Equals “OpenccEasyConvert(SimplifiedText, ConversionType::S2T)”
+
 
 
 
