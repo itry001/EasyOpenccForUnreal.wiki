@@ -8,8 +8,7 @@ Anyone who needs to convert Chinese strings between in simplified chinese and tr
 
 ![StepEnable](https://github.com/user-attachments/assets/84735079-d862-4d42-9c8c-4132f7c05f00)
 
-# How to use
-Call BlueprintFunction "OpenccEasyConvert" to convert a String
+
 
 
 UENUM(BlueprintType)
@@ -55,6 +54,7 @@ enum class ConversionType :uint8
 
 static FString OpenccEasyConvert(const FString& Text, ConversionType Type);
 
-
+# How to use
+Call BlueprintFunction "OpenccEasyConvert" to convert a String
 <img width="1773" height="507" alt="image" src="https://github.com/user-attachments/assets/c70533a5-0c29-42a6-a27b-b59bbf6831be" />
 
